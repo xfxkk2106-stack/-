@@ -1,0 +1,52 @@
+#配置数据库
+spring:
+  aop:
+    auto: true    #开启AOP切面
+    proxy-target-class: false   #不开启CGLIB代理 相当于spring中的xml
+  datasource:
+    username: XXXX
+    password: XXXX
+    url: jdbc:mysql:/?serverTimezone=UTC&useUnicode=true&characterEncoding=utf-8
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  #配置redis
+  redis:
+    #本地redis
+    host: XXXX
+    port: 6379
+    password: XXXX
+
+  #配置邮箱
+  mail:
+    #配置SMTP服务器地址
+    host: smtp.qq.com
+    #发送者邮箱
+    username: XXXX
+
+    #配置密码 不是真正的密码 而是授权码
+    password: XXXX
+
+    #端口号 ( 在 百度上 搜索即可 )
+    port: 587
+    #默认的邮件编码为UTF-8
+    default-encoding: utf-8
+    #配置SSL 加密工厂
+    properties:
+      mail:
+        smtp:
+          starttls:
+            enable: true
+minio:
+  endpoint: XXXX
+  accessKey: XXXX
+  secretKey: XXXX
+  bucketName: XXXX
+
+
+mybatis-plus:
+  mapper-locations: mapper/*.xml
+#  configuration:
+#    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl   # 控制台输出日志
+server:
+  port: 8080
+

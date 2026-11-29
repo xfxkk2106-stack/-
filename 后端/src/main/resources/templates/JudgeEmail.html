@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <style type="text/css">
+        .box{
+            padding: 10%;
+            border-radius: 50px;
+            border-left: #42A1DA solid 5px;
+            background-color: rgba(88,170,246, 0.4);
+            color: white;
+        }
+    </style>
+</head>
+<body style="font-family: '楷体';background-color: white">
+<div style="margin-left:auto;margin-right:auto;font-family: '楷体';max-width:540px;background-color: white;padding: 3%;">
+    <div class="box" style="font-size:20px;line-height:25px;padding:40px;">
+        <div style="text-align:center;margin-bottom:30px;text-shadow: 2px 2px #2FDAF5;"><a href="https://8.153.70.207:8080" target="_blank">数据实时监控中心</a></div>
+        <h1 style="font-size:20px;line-height:29px;margin:0 0 20px 0;text-align:center;color:#333;">您的验证码：</h1>
+        <p style="font-size:32px;line-height:26px;margin:0 0 24px 0;text-align:center;">[[${judgeMsg}]] </p>
+        <p style="margin:24px 0 12px 0;text-align:center;color:#737373;font-size:11px;line-height:18px;"></p>
+    </div>
+</div>
+</body>
+</html>
